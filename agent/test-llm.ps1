@@ -1,6 +1,6 @@
 $headers = @{
     "Content-Type" = "application/json"
-    "Authorization" = "Bearer <your_daidai_key>"
+    "Authorization" = "Bearer $env:DAIDAI_API_KEY"
 }
 
 $body = @{

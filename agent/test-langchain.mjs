@@ -6,7 +6,7 @@ async function test() {
   
   const model = new ChatOpenAI({
     model: "gpt-4o-mini",
-    apiKey: "<your_daidai_key>",
+    apiKey: process.env.DAIDAI_API_KEY,
     configuration: { 
       baseURL: "https://daidai.rxwysystem.com"
     },

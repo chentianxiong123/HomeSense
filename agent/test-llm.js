@@ -13,7 +13,7 @@ const options = {
   method: 'POST',
   headers: {
     'Content-Type': 'application/json',
-    'Authorization': 'Bearer <your_daidai_key>',
+    'Authorization': 'Bearer ' + process.env.DAIDAI_API_KEY,
     'Content-Length': Buffer.byteLength(postData)
   }
 };
